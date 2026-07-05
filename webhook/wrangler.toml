@@ -1,0 +1,12 @@
+name = "tg-idea-capture"
+main = "worker.js"
+compatibility_date = "2024-11-01"
+
+# KV holds pending messages until Alex ingests them.
+# The id is filled in by SETUP step 4 (`wrangler kv namespace create TG_KV`).
+kv_namespaces = [
+  { binding = "TG_KV", id = "PASTE_KV_ID_HERE" }
+]
+
+# Secrets are NOT stored here. Set them with `wrangler secret put` (SETUP step 5):
+#   WEBHOOK_SECRET, PULL_TOKEN, BOT_TOKEN

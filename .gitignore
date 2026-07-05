@@ -1,0 +1,11 @@
+# secrets — never commit
+webhook/secrets.local.txt
+secret.token
+state.json
+
+# wrangler local state
+webhook/.wrangler/
+.wrangler/
+
+# node
+node_modules/
